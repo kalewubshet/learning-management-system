@@ -1,0 +1,86 @@
+/* dashboard.css */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fe;
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 250px;
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    color: #4a5cff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.user-profile {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.role-badge {
+    background: #eef1ff;
+    color: #4a5cff;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+/* Menu Links */
+.menu a {
+    display: block;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: #555;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.menu a:hover, .menu a.active {
+    background-color: #4a5cff;
+    color: white;
+}
+
+.logout-btn {
+    margin-top: auto; /* Pushes logout to bottom */
+    background-color: #ffeaea !important;
+    color: #d9534f !important;
+}
+
+.logout-btn:hover {
+    background-color: #d9534f !important;
+    color: white !important;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+header h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+.content-area {
+    margin-top: 20px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
